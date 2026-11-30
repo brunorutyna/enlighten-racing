@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-27T14:49:03+00:00",
- "as_of": "2026-11-25",
+ "generated_at": "2026-11-30T14:53:46+00:00",
+ "as_of": "2026-11-27",
  "start_cash_dkk": 20000.0,
  "costs": {
   "commission_pct": 0.08,
@@ -37,11 +37,11 @@
     "return_pct": 0.0,
     "max_dd_pct": 0.0,
     "sharpe": null,
-    "days": 17,
+    "days": 19,
     "trades": 0,
     "win_rate_pct": null,
-    "vs_spy_pp": 3.0,
-    "vs_c25_pp": 3.16
+    "vs_spy_pp": 1.5,
+    "vs_c25_pp": 0.79
    },
    "equity": [
     {
@@ -111,16 +111,20 @@
     {
      "date": "2026-11-25",
      "value": 20000.0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 20000.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 20000.0
     }
    ],
    "cash_dkk": 20000.0,
    "holdings": [],
    "trades": [],
    "notes": [
-    {
-     "date": "2026-11-12",
-     "text": "Saxoman stays 100% in cash today: no candidate cleared the upside and Kelly gates."
-    },
     {
      "date": "2026-11-13",
      "text": "Saxoman stays 100% in cash today: no candidate cleared the valuation and Kelly gates."
@@ -156,6 +160,10 @@
     {
      "date": "2026-11-25",
      "text": "Saxoman stays 100% in cash today: Danish candidates GMAB, DSV and NSIS-B all failed the upside gate."
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Saxoman stays in cash today; no candidate passed the scenario and Kelly gates."
     }
    ],
    "pending_orders": 0,
@@ -182,15 +190,15 @@
     }
    ],
    "summary": {
-    "value": 18601.03,
-    "return_pct": -6.99,
+    "value": 19038.12,
+    "return_pct": -4.81,
     "max_dd_pct": -7.18,
-    "sharpe": -5.93,
-    "days": 17,
-    "trades": 9,
+    "sharpe": -3.38,
+    "days": 19,
+    "trades": 10,
     "win_rate_pct": 0.0,
-    "vs_spy_pp": -3.99,
-    "vs_c25_pp": -3.83
+    "vs_spy_pp": -3.31,
+    "vs_c25_pp": -4.02
    },
    "equity": [
     {
@@ -260,33 +268,41 @@
     {
      "date": "2026-11-25",
      "value": 18601.03
+    },
+    {
+     "date": "2026-11-26",
+     "value": 18913.67
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19038.12
     }
    ],
-   "cash_dkk": 6324.92,
+   "cash_dkk": 5220.87,
    "holdings": [
     {
      "symbol": "NOVO-B.CO",
      "qty": 27,
      "ccy": "DKK",
      "since": "2026-11-05",
-     "value_dkk": 7406.1,
-     "pnl_pct": -3.12
+     "value_dkk": 7576.2,
+     "pnl_pct": -0.9
     },
     {
      "symbol": "DANSKE.CO",
-     "qty": 10,
+     "qty": 13,
      "ccy": "DKK",
      "since": "2026-11-05",
-     "value_dkk": 3531.0,
-     "pnl_pct": -1.75
+     "value_dkk": 4738.5,
+     "pnl_pct": 0.87
     },
     {
      "symbol": "NKT.CO",
      "qty": 2,
      "ccy": "DKK",
      "since": "2026-11-05",
-     "value_dkk": 1421.0,
-     "pnl_pct": -15.21
+     "value_dkk": 1520.0,
+     "pnl_pct": -9.3
     }
    ],
    "trades": [
@@ -382,13 +398,19 @@
      "dkk": 1477.26,
      "time": "2026-11-26T14:51Z",
      "pnl_dkk": -198.58
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "DANSKE.CO",
+     "side": "buy",
+     "qty": 3,
+     "price": 364.6822,
+     "ccy": "DKK",
+     "dkk": 1104.05,
+     "time": "2026-11-30T14:50Z"
     }
    ],
    "notes": [
-    {
-     "date": "2026-11-12",
-     "text": "Bruno holds all four Danish positions today, no trades."
-    },
     {
      "date": "2026-11-13",
      "text": "Bought 3 more Novo Nordisk shares."
@@ -424,6 +446,10 @@
     {
      "date": "2026-11-25",
      "text": "Bruno sold all 8 Vestas and 2 of 4 NKT shares."
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Bruno adds 3 Danske Bank shares and holds Novo Nordisk and NKT."
     }
    ],
    "pending_orders": 0,
@@ -450,15 +476,15 @@
     }
    ],
    "summary": {
-    "value": 18644.7,
-    "return_pct": -6.78,
+    "value": 18637.24,
+    "return_pct": -6.81,
     "max_dd_pct": -9.7,
-    "sharpe": -1.83,
-    "days": 17,
+    "sharpe": -1.74,
+    "days": 19,
     "trades": 17,
     "win_rate_pct": 25.0,
-    "vs_spy_pp": -3.78,
-    "vs_c25_pp": -3.62
+    "vs_spy_pp": -5.31,
+    "vs_c25_pp": -6.02
    },
    "equity": [
     {
@@ -528,6 +554,14 @@
     {
      "date": "2026-11-25",
      "value": 18644.7
+    },
+    {
+     "date": "2026-11-26",
+     "value": 18630.82
+    },
+    {
+     "date": "2026-11-27",
+     "value": 18637.24
     }
    ],
    "cash_dkk": 798.72,
@@ -537,8 +571,8 @@
      "qty": 26,
      "ccy": "USD",
      "since": "2026-11-24",
-     "value_dkk": 17845.98,
-     "pnl_pct": -0.28
+     "value_dkk": 17838.52,
+     "pnl_pct": -0.32
     }
    ],
    "trades": [
@@ -746,15 +780,15 @@
     }
    ],
    "summary": {
-    "value": 19525.7,
-    "return_pct": -2.37,
+    "value": 19652.13,
+    "return_pct": -1.74,
     "max_dd_pct": -3.82,
-    "sharpe": -3.64,
-    "days": 17,
+    "sharpe": -2.37,
+    "days": 19,
     "trades": 2,
     "win_rate_pct": null,
-    "vs_spy_pp": 0.63,
-    "vs_c25_pp": 0.79
+    "vs_spy_pp": -0.24,
+    "vs_c25_pp": -0.95
    },
    "equity": [
     {
@@ -824,6 +858,14 @@
     {
      "date": "2026-11-25",
      "value": 19525.7
+    },
+    {
+     "date": "2026-11-26",
+     "value": 19511.78
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19652.13
     }
    ],
    "cash_dkk": 1615.36,
@@ -833,16 +875,16 @@
      "qty": 14,
      "ccy": "USD",
      "since": "2026-11-04",
-     "value_dkk": 9130.24,
-     "pnl_pct": -0.37
+     "value_dkk": 9179.02,
+     "pnl_pct": 0.17
     },
     {
      "symbol": "DBC",
      "qty": 44,
      "ccy": "USD",
      "since": "2026-11-04",
-     "value_dkk": 8780.1,
-     "pnl_pct": -4.78
+     "value_dkk": 8857.74,
+     "pnl_pct": -3.94
     }
    ],
    "trades": [
@@ -892,15 +934,15 @@
     }
    ],
    "summary": {
-    "value": 19047.17,
-    "return_pct": -4.76,
+    "value": 19353.03,
+    "return_pct": -3.23,
     "max_dd_pct": -7.76,
-    "sharpe": -3.12,
-    "days": 17,
+    "sharpe": -1.87,
+    "days": 19,
     "trades": 9,
     "win_rate_pct": 33.3,
-    "vs_spy_pp": -1.76,
-    "vs_c25_pp": -1.6
+    "vs_spy_pp": -1.73,
+    "vs_c25_pp": -2.44
    },
    "equity": [
     {
@@ -970,6 +1012,14 @@
     {
      "date": "2026-11-25",
      "value": 19047.17
+    },
+    {
+     "date": "2026-11-26",
+     "value": 19086.79
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19353.03
     }
    ],
    "cash_dkk": 8983.8,
@@ -979,24 +1029,24 @@
      "qty": 15,
      "ccy": "DKK",
      "since": "2026-11-06",
-     "value_dkk": 4114.5,
-     "pnl_pct": 1.67
+     "value_dkk": 4209.0,
+     "pnl_pct": 4.0
     },
     {
      "symbol": "ABNB",
      "qty": 3,
      "ccy": "USD",
      "since": "2026-11-09",
-     "value_dkk": 3520.89,
-     "pnl_pct": -10.19
+     "value_dkk": 3661.64,
+     "pnl_pct": -6.6
     },
     {
      "symbol": "PANW",
      "qty": 1,
      "ccy": "USD",
      "since": "2026-11-20",
-     "value_dkk": 2427.98,
-     "pnl_pct": 1.1
+     "value_dkk": 2498.59,
+     "pnl_pct": 4.04
     }
    ],
    "trades": [
@@ -1119,15 +1169,15 @@
     }
    ],
    "summary": {
-    "value": 19212.54,
-    "return_pct": -3.94,
+    "value": 19438.74,
+    "return_pct": -2.81,
     "max_dd_pct": -6.04,
-    "sharpe": -3.58,
-    "days": 15,
+    "sharpe": -2.29,
+    "days": 17,
     "trades": 4,
     "win_rate_pct": null,
-    "vs_spy_pp": -4.14,
-    "vs_c25_pp": 0.72
+    "vs_spy_pp": -4.56,
+    "vs_c25_pp": -0.48
    },
    "equity": [
     {
@@ -1189,6 +1239,14 @@
     {
      "date": "2026-11-25",
      "value": 19212.54
+    },
+    {
+     "date": "2026-11-26",
+     "value": 19329.24
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19438.74
     }
    ],
    "cash_dkk": 1230.44,
@@ -1198,32 +1256,32 @@
      "qty": 16,
      "ccy": "DKK",
      "since": "2026-11-06",
-     "value_dkk": 4953.6,
-     "pnl_pct": 3.9
+     "value_dkk": 4825.6,
+     "pnl_pct": 1.22
     },
     {
      "symbol": "DANSKE.CO",
      "qty": 13,
      "ccy": "DKK",
      "since": "2026-11-06",
-     "value_dkk": 4590.3,
-     "pnl_pct": -1.52
+     "value_dkk": 4702.1,
+     "pnl_pct": 0.88
     },
     {
      "symbol": "DEMANT.CO",
      "qty": 13,
      "ccy": "DKK",
      "since": "2026-11-06",
-     "value_dkk": 4230.2,
-     "pnl_pct": -13.54
+     "value_dkk": 4396.6,
+     "pnl_pct": -10.14
     },
     {
      "symbol": "JYSK.CO",
      "qty": 4,
      "ccy": "DKK",
      "since": "2026-11-06",
-     "value_dkk": 4208.0,
-     "pnl_pct": -5.4
+     "value_dkk": 4284.0,
+     "pnl_pct": -3.69
     }
    ],
    "trades": [
@@ -1364,6 +1422,14 @@
     {
      "date": "2026-11-25",
      "value": 4886.0879
+    },
+    {
+     "date": "2026-11-26",
+     "value": 4882.2894
+    },
+    {
+     "date": "2026-11-27",
+     "value": 4961.7528
     }
    ]
   },
@@ -1457,6 +1523,14 @@
     {
      "date": "2026-11-25",
      "value": 1927.59
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1955.27
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1974.73
     }
    ]
   }
@@ -1530,6 +1604,10 @@
    {
     "date": "2026-11-25",
     "text": "Mega Zord ate turkey-free leftovers and held still: one wobbly Danish week is not a reason to rebuild the longship."
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Mega Zord tested a calmer Danish racer in the garage, but it wasn't steady enough to roll out, so Viking Velocity rows on alone."
    }
   ]
  }
